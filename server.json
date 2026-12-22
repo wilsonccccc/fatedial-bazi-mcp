@@ -1,7 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zsthimself/fatedial-bazi-mcp",
-  "description": "FateDial BaZi MCP Server — 6 deterministic Chinese calendar tools: Four Pillars chart, life K-line, Ziwei Doushu, Chinese almanac, BaZi compatibility, and 2027 Tai Sui & lucky colors.",
+  "title": "FateDial BaZi MCP Server",
+  "description": "Deterministic BaZi & Chinese calendar MCP: Four Pillars, life K-line, Ziwei, almanac & 2027.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
